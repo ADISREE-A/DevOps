@@ -1,0 +1,55 @@
+WAVE-PARTICLE DUALITY
+=====================
+
+Core Idea
+---------
+In classical physics, waves (such as ripples on water) and particles (such as
+billiard balls) are distinct categories. In quantum physics, every quantum
+entity—including photons, electrons, atoms, and even large molecules—exhibits
+both wave-like and particle-like properties depending on how it is observed.
+
+The de Broglie Wavelength
+-------------------------
+In 1924, Louis de Broglie proposed that any particle with momentum p has an
+associated wavelength given by:
+
+    lambda = h / p
+
+where:
+  - lambda is the de Broglie wavelength
+  - h is Planck's constant (~6.626 x 10^-34 J*s)
+  - p = m * v is momentum (for non-relativistic speeds)
+
+For everyday macroscopic objects, h is so small that the wavelength is far too
+tiny to observe. For electrons and other microscopic particles, the wavelength
+is comparable to atomic spacing, producing observable diffraction and
+interference.
+
+The Double-Slit Experiment
+--------------------------
+The double-slit experiment is the clearest demonstration of wave-particle
+duality:
+
+1. Particles Sent One at a Time
+   Electrons are fired individually toward a barrier with two narrow slits and
+   recorded on a detector screen behind it.
+
+2. Particle-Like Detection
+   Each electron hits the screen at a single localized spot, like a particle.
+
+3. Wave-Like Distribution
+   After thousands of electrons arrive, their spots build up an interference
+   pattern of alternating bright and dark bands—the signature of waves passing
+   through both slits and interfering with each other.
+
+4. Effect of Which-Path Measurement
+   If a detector is placed at the slits to determine which slit each electron
+   passes through, the interference pattern disappears and the distribution
+   matches two overlapping single-slit bands.
+
+Complementarity
+---------------
+Niels Bohr summarized this behavior with the principle of complementarity:
+wave and particle descriptions are complementary aspects of a quantum system.
+No single experimental setup reveals both full interference visibility and
+complete which-path information simultaneously.

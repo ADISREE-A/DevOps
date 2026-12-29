@@ -1,0 +1,45 @@
+INTRODUCTION TO QUANTUM PHYSICS
+=================================
+
+What Is Quantum Physics?
+------------------------
+Quantum physics (also called quantum mechanics) is the branch of physics that
+describes nature at the smallest scales: atoms, electrons, photons, and other
+subatomic particles. At these scales, energy, momentum, angular momentum, and
+other quantities often come in discrete packets called "quanta" rather than
+varying continuously as in classical physics.
+
+Why Classical Physics Was Not Enough
+------------------------------------
+By the late 19th century, classical mechanics and electromagnetism explained
+most macroscopic phenomena, but several experimental puzzles remained:
+
+1. Blackbody Radiation (Ultraviolet Catastrophe)
+   Classical theory predicted that a hot, idealized object would emit infinite
+   energy at high frequencies. In 1900, Max Planck resolved this by proposing
+   that energy is emitted and absorbed in discrete packets proportional to
+   frequency: E = h * f, where h is Planck's constant.
+
+2. The Photoelectric Effect
+   Light shining on a metal surface ejects electrons only if the light's
+   frequency exceeds a threshold, regardless of its intensity. In 1905, Albert
+   Einstein explained this by treating light as particles (photons), each
+   carrying energy E = h * f.
+
+3. Atomic Stability and Line Spectra
+   Classical physics predicted that orbiting electrons would rapidly radiate
+   away energy and spiral into the nucleus. In 1913, Niels Bohr proposed that
+   electrons occupy quantized energy levels, emitting or absorbing photons only
+   when transitioning between levels.
+
+Key Early Milestones
+--------------------
+- 1900: Max Planck introduces the quantum of action (h).
+- 1905: Albert Einstein explains the photoelectric effect with light quanta.
+- 1913: Niels Bohr introduces the quantized model of the hydrogen atom.
+- 1924: Louis de Broglie proposes wave-particle duality for matter.
+- 1925-1926: Werner Heisenberg (matrix mechanics) and Erwin Schrodinger
+  (wave mechanics) formulate modern quantum mechanics.
+- 1927: Heisenberg states the uncertainty principle; Fifth Solvay Conference
+  debates the foundations of quantum theory.
+- 1964: John Stewart Bell derives Bell's theorem to test local realism.

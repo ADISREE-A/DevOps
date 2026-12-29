@@ -1,0 +1,56 @@
+QUANTUM ENTANGLEMENT AND NONLOCALITY
+====================================
+
+What Is Quantum Entanglement?
+-----------------------------
+Quantum entanglement occurs when two or more particles become correlated in
+such a way that the quantum state of the combined system cannot be written as
+a simple product of independent states for each particle.
+
+Example (Bell State):
+Two qubits can share the entangled state:
+
+    |Phi+> = (1 / sqrt(2)) * (|00> + |11>)
+
+Neither qubit individually has a definite value of 0 or 1 before measurement.
+Yet if the first qubit is measured and found to be 0, the second is guaranteed
+to be 0; if the first is 1, the second is guaranteed to be 1—even if the two
+qubits are separated by a vast distance.
+
+The EPR Paradox
+---------------
+In 1935, Albert Einstein, Boris Podolsky, and Nathan Rosen (EPR) argued that
+quantum mechanics must be incomplete. They assumed "local realism":
+  - Locality: An object is influenced only by its immediate surroundings (no
+    instantaneous influence across space).
+  - Realism: Physical properties have definite pre-existing values independent
+    of measurement.
+
+They suggested that "hidden variables" might underlie quantum mechanics and
+determine measurement outcomes in advance.
+
+Bell's Theorem and Experiments
+------------------------------
+In 1964, John Stewart Bell proved a mathematical inequality that any local
+hidden-variable theory must obey. Quantum mechanics predicts stronger
+correlations that violate Bell's inequality.
+
+Decades of increasingly rigorous experiments—notably by John Clauser, Alain
+Aspect, and Anton Zeilinger (awarded the 2022 Nobel Prize in Physics)—have
+repeatedly confirmed quantum mechanics and violated Bell inequalities, closing
+major experimental loopholes.
+
+Does Entanglement Allow Faster-Than-Light Communication?
+--------------------------------------------------------
+No. This is prevented by the no-communication theorem. Each observer sees a
+completely random sequence of local measurement outcomes (for example, 50% 0s
+and 50% 1s). The correlation between outcomes can only be discovered after
+comparing results using an ordinary classical channel limited by the speed of
+light.
+
+Practical Uses of Entanglement
+------------------------------
+- Quantum key distribution (e.g., E91 protocol) for tamper-evident encryption
+- Quantum teleportation (transferring an unknown quantum state using
+  entanglement plus classical communication)
+- Quantum error correction and entanglement-assisted metrology

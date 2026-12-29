@@ -1,0 +1,60 @@
+UNCERTAINTY, WAVEFUNCTIONS, AND SUPERPOSITION
+=============================================
+
+The Wavefunction and the Born Rule
+----------------------------------
+In quantum mechanics, the state of a system is described by a mathematical
+function called the wavefunction, usually written as psi (psi(x, t)).
+
+The wavefunction itself is complex-valued and not directly observable. Max
+Born proposed the statistical interpretation (the Born rule): the squared
+magnitude |psi(x, t)|^2 gives the probability density of finding the particle
+at position x at time t.
+
+Superposition
+-------------
+Because the Schrodinger equation is linear, any valid combination (sum) of
+quantum states is also a valid quantum state. This is the principle of
+superposition.
+
+For example, a qubit (quantum bit) does not have to be strictly in state |0>
+or |1>. It can exist in a superposition:
+
+    |psi> = alpha |0> + beta |1>
+
+where alpha and beta are complex amplitudes satisfying |alpha|^2 + |beta|^2 = 1.
+When measured in the {0, 1} basis, the outcome is 0 with probability |alpha|^2
+and 1 with probability |beta|^2.
+
+Schrodinger's Cat
+-----------------
+In 1935, Erwin Schrodinger devised a famous thought experiment illustrating the
+tension between quantum superposition and everyday experience: a cat in a
+sealed box whose fate is linked to the radioactive decay of a single atom.
+According to a naive extension of superposition, before observation the atom
+(and therefore the cat) is in a combined state of decayed/dead and
+undecayed/alive.
+
+In practice, large warm objects interact constantly with their environment,
+causing rapid decoherence—suppressing observable interference between
+macroscopic states long before a human opens the box.
+
+Heisenberg's Uncertainty Principle
+----------------------------------
+In 1927, Werner Heisenberg showed that certain pairs of physical properties
+(called complementary or canonically conjugate variables) cannot both be
+precisely defined at the same time. For position (x) and momentum (p):
+
+    Delta_x * Delta_p >= h_bar / 2
+
+where h_bar = h / (2 * pi) is the reduced Planck constant (~1.055 x 10^-34 J*s).
+
+A similar relation links energy uncertainty and characteristic time intervals:
+
+    Delta_E * Delta_t >= h_bar / 2
+
+Important Note:
+The uncertainty principle is not merely a flaw in measuring instruments. It is
+a fundamental property of quantum states, arising directly from the wave nature
+of matter (a tightly localized wave packet requires a broad range of
+wavelengths, and therefore a broad range of momenta).
