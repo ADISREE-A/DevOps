@@ -1,0 +1,65 @@
+KEY EQUATIONS AND REAL-WORLD APPLICATIONS
+=========================================
+
+Fundamental Constants
+---------------------
+- Planck's constant:          h     = 6.62607015 x 10^-34 J*s
+- Reduced Planck's constant:  h_bar = h / (2 * pi) ~ 1.054571817 x 10^-34 J*s
+- Speed of light in vacuum:   c     = 299,792,458 m/s
+
+Core Equations (Plain Text)
+---------------------------
+1. Planck-Einstein Relation (photon energy)
+   E = h * f = h * c / lambda
+
+2. de Broglie Wavelength (matter waves)
+   lambda = h / p
+
+3. Heisenberg Uncertainty Principle (position-momentum)
+   Delta_x * Delta_p >= h_bar / 2
+
+4. Time-Dependent Schrodinger Equation (1D non-relativistic)
+   i * h_bar * (d psi / dt) = -(h_bar^2 / (2 * m)) * (d^2 psi / dx^2) + V(x) * psi
+
+5. Time-Independent Schrodinger Equation
+   H * psi = E * psi
+   (where H is the Hamiltonian operator representing total energy)
+
+6. Hydrogen Atom Energy Levels (Bohr model / non-relativistic limit)
+   E_n = -13.6 eV / n^2,   for n = 1, 2, 3, ...
+
+Real-World Applications
+-----------------------
+1. Semiconductors and Transistors
+   Modern electronics rely on quantum band theory of solids. Understanding
+   discrete energy bands and electron tunneling enables transistors, CPUs,
+   memory chips, LEDs, and solar cells.
+
+2. Lasers
+   Stimulated emission of photons between quantized energy levels produces
+   coherent, narrow-beam light used in fiber-optic communications, surgery,
+   manufacturing, barcode scanners, and precision interferometry.
+
+3. Magnetic Resonance Imaging (MRI)
+   MRI uses the quantum mechanical spin of hydrogen nuclei (protons) placed in
+   strong magnetic fields to produce detailed non-invasive images of soft
+   tissue inside the body.
+
+4. Atomic Clocks and GPS
+   Atomic clocks lock onto the extraordinarily stable frequency of a quantized
+   electronic transition (such as in cesium-133). GPS satellites depend on
+   this timing precision alongside relativistic corrections.
+
+5. Electron Microscopy
+   Because electrons can have much shorter de Broglie wavelengths than visible
+   light, electron microscopes resolve structures at atomic and nanometer
+   scales.
+
+6. Quantum Technologies (Emerging)
+   - Quantum Computing: Uses superposition and entanglement to tackle specific
+     problems such as simulating molecules, factoring large integers, and
+     quantum optimization.
+   - Quantum Cryptography: Uses quantum states to detect eavesdropping during
+     encryption key exchange.
+   - Quantum Sensing: Uses fragile quantum states to achieve ultra-sensitive
+     measurements of magnetic fields, gravity, and time.
